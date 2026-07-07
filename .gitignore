@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+
+.pytest_cache/
+
+reports/
+logs/
+
+venv/
+.venv/
+
+.vscode/
+.idea/
+
+# 临时文件
+*.xlsx
+*.txt
+*.log
+
+.DS_Store
+Thumbs.db

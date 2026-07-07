@@ -1,0 +1,42 @@
+# ============================================================
+# 环境配置文件 — 使用前请修改为你的实际环境信息
+# ============================================================
+
+# 当前使用的环境：dev / test / prod
+active_env: test
+
+# 语言：cn=中文  intl=英文
+locale: cn
+
+# 登录账号（多账号切换用 active 指定当前使用的账号）
+login:
+  active: "account1"
+  accounts:
+    account1:
+      email: "your_email@example.com"
+      password: "your_password"
+    account2:
+      email: "your_email2@example.com"
+      password: "your_password"
+
+# 认证配置 — 根据你的接口调整
+auth:
+  login_path: "/api/auth/login"            # 登录接口路径
+  token_field: "data.accessToken"          # 登录响应中 token 所在的字段路径（用 . 分隔嵌套）
+
+# 环境列表
+environments:
+  dev:
+    base_url: "https://your-api.example.com"
+    timeout: 30
+    description: "开发环境"
+
+  test:
+    base_url: "https://your-test-api.example.com"
+    timeout: 30
+    description: "测试环境"
+
+  prod:
+    base_url: "https://your-prod-api.example.com"
+    timeout: 30
+    description: "生产环境"
